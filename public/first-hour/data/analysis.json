@@ -36,23 +36,23 @@
       "category": "Very High",
       "vix_min": 19.92,
       "vix_max": 30.61,
-      "range_mean": 53.11,
-      "range_median": 52.54,
+      "range_mean": 54.21,
+      "range_median": 53.3,
       "count": 40
     }
   ],
   "dow_analysis": [
     {
       "day": "Monday",
-      "range_mean": 39.56,
+      "range_mean": 41.52,
       "range_median": 34.33,
       "count": 48
     },
     {
       "day": "Tuesday",
-      "range_mean": 37.19,
-      "range_median": 30.76,
-      "count": 52
+      "range_mean": 38.1,
+      "range_median": 31.22,
+      "count": 53
     },
     {
       "day": "Wednesday",
@@ -68,12 +68,28 @@
     },
     {
       "day": "Friday",
-      "range_mean": 43.15,
-      "range_median": 40.02,
-      "count": 50
+      "range_mean": 43.19,
+      "range_median": 39.77,
+      "count": 49
     }
   ],
   "recent_days": [
+    {
+      "date": "2026-11-24",
+      "day_of_week": "Tuesday",
+      "first_hour_range": 85.02001953125,
+      "first_hour_high": 7223.9501953125,
+      "first_hour_low": 7138.93017578125,
+      "vix_close": 26.6200008392334
+    },
+    {
+      "date": "2026-11-23",
+      "day_of_week": "Monday",
+      "first_hour_range": 135.669921875,
+      "first_hour_high": 7288.330078125,
+      "first_hour_low": 7152.66015625,
+      "vix_close": null
+    },
     {
       "date": "2026-11-20",
       "day_of_week": "Friday",
@@ -97,27 +113,11 @@
       "first_hour_high": 7367.68017578125,
       "first_hour_low": 7303.22021484375,
       "vix_close": 25.459999084472656
-    },
-    {
-      "date": "2026-11-17",
-      "day_of_week": "Tuesday",
-      "first_hour_range": 36.05029296875,
-      "first_hour_high": 7415.3701171875,
-      "first_hour_low": 7379.31982421875,
-      "vix_close": 22.90999984741211
-    },
-    {
-      "date": "2026-11-16",
-      "day_of_week": "Monday",
-      "first_hour_range": 63.80029296875,
-      "first_hour_high": 7515.60009765625,
-      "first_hour_low": 7451.7998046875,
-      "vix_close": null
     }
   ],
-  "last_updated": "2026-11-21T01:50:46.452619",
+  "last_updated": "2026-11-25T03:50:39.636262",
   "date_range": {
-    "start": "2025-11-21",
-    "end": "2026-11-20"
+    "start": "2025-11-25",
+    "end": "2026-11-24"
   }
 }
