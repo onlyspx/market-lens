@@ -11,54 +11,54 @@
     {
       "category": "Low",
       "vix_min": 15.74,
-      "vix_max": 16.68,
-      "range_mean": 38.62,
-      "range_median": 29.06,
+      "vix_max": 16.73,
+      "range_mean": 39.91,
+      "range_median": 32.4,
       "count": 39
     },
     {
       "category": "Medium",
-      "vix_min": 16.73,
-      "vix_max": 18.0,
-      "range_mean": 39.56,
-      "range_median": 35.08,
+      "vix_min": 16.75,
+      "vix_max": 18.02,
+      "range_mean": 38.72,
+      "range_median": 34.69,
       "count": 40
     },
     {
       "category": "High",
-      "vix_min": 18.02,
-      "vix_max": 20.23,
-      "range_mean": 44.83,
-      "range_median": 36.05,
+      "vix_min": 18.06,
+      "vix_max": 20.29,
+      "range_mean": 45.6,
+      "range_median": 36.3,
       "count": 39
     },
     {
       "category": "Very High",
-      "vix_min": 20.29,
+      "vix_min": 20.66,
       "vix_max": 30.61,
-      "range_mean": 54.68,
-      "range_median": 52.66,
+      "range_mean": 54.76,
+      "range_median": 52.92,
       "count": 40
     }
   ],
   "dow_analysis": [
     {
       "day": "Monday",
-      "range_mean": 41.9,
-      "range_median": 35.08,
-      "count": 47
+      "range_mean": 41.77,
+      "range_median": 35.47,
+      "count": 48
     },
     {
       "day": "Tuesday",
-      "range_mean": 38.63,
+      "range_mean": 38.83,
       "range_median": 31.82,
       "count": 52
     },
     {
       "day": "Wednesday",
-      "range_mean": 37.45,
-      "range_median": 32.51,
-      "count": 52
+      "range_mean": 37.86,
+      "range_median": 33.37,
+      "count": 53
     },
     {
       "day": "Thursday",
@@ -68,12 +68,20 @@
     },
     {
       "day": "Friday",
-      "range_mean": 44.88,
+      "range_mean": 44.9,
       "range_median": 40.5,
       "count": 49
     }
   ],
   "recent_days": [
+    {
+      "date": "2026-12-09",
+      "day_of_week": "Wednesday",
+      "first_hour_range": 56.58984375,
+      "first_hour_high": 7287.509765625,
+      "first_hour_low": 7230.919921875,
+      "vix_close": 21.829999923706055
+    },
     {
       "date": "2026-12-08",
       "day_of_week": "Tuesday",
@@ -105,19 +113,11 @@
       "first_hour_high": 7378.830078125,
       "first_hour_low": 7345.47021484375,
       "vix_close": 18.3799991607666
-    },
-    {
-      "date": "2026-12-02",
-      "day_of_week": "Wednesday",
-      "first_hour_range": 45.60986328125,
-      "first_hour_high": 7427.35986328125,
-      "first_hour_low": 7381.75,
-      "vix_close": 19.260000228881836
     }
   ],
-  "last_updated": "2026-12-09T05:10:43.472861",
+  "last_updated": "2026-12-10T09:05:09.857113",
   "date_range": {
-    "start": "2025-12-09",
-    "end": "2026-12-08"
+    "start": "2025-12-10",
+    "end": "2026-12-09"
   }
 }
