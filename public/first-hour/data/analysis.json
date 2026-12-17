@@ -11,32 +11,32 @@
     {
       "category": "Low",
       "vix_min": 15.77,
-      "vix_max": 16.87,
-      "range_mean": 39.2,
+      "vix_max": 16.88,
+      "range_mean": 39.16,
       "range_median": 32.54,
       "count": 40
     },
     {
       "category": "Medium",
-      "vix_min": 16.88,
-      "vix_max": 18.21,
-      "range_mean": 39.92,
+      "vix_min": 16.89,
+      "vix_max": 18.29,
+      "range_mean": 39.91,
       "range_median": 34.59,
       "count": 39
     },
     {
       "category": "High",
-      "vix_min": 18.29,
-      "vix_max": 20.83,
-      "range_mean": 48.47,
-      "range_median": 39.98,
+      "vix_min": 18.36,
+      "vix_max": 21.01,
+      "range_mean": 49.45,
+      "range_median": 42.75,
       "count": 40
     },
     {
       "category": "Very High",
-      "vix_min": 21.01,
+      "vix_min": 21.04,
       "vix_max": 30.61,
-      "range_mean": 54.35,
+      "range_mean": 54.77,
       "range_median": 51.9,
       "count": 40
     }
@@ -56,15 +56,15 @@
     },
     {
       "day": "Wednesday",
-      "range_mean": 38.28,
-      "range_median": 34.04,
-      "count": 53
+      "range_mean": 38.49,
+      "range_median": 35.04,
+      "count": 52
     },
     {
       "day": "Thursday",
-      "range_mean": 47.24,
-      "range_median": 38.64,
-      "count": 49
+      "range_mean": 47.93,
+      "range_median": 39.38,
+      "count": 50
     },
     {
       "day": "Friday",
@@ -74,6 +74,14 @@
     }
   ],
   "recent_days": [
+    {
+      "date": "2026-12-17",
+      "day_of_week": "Thursday",
+      "first_hour_range": 82.1298828125,
+      "first_hour_high": 7137.60009765625,
+      "first_hour_low": 7055.47021484375,
+      "vix_close": 23.770000457763672
+    },
     {
       "date": "2026-12-16",
       "day_of_week": "Wednesday",
@@ -105,19 +113,11 @@
       "first_hour_high": 7069.93994140625,
       "first_hour_low": 7029.1298828125,
       "vix_close": 26.229999542236328
-    },
-    {
-      "date": "2026-12-10",
-      "day_of_week": "Thursday",
-      "first_hour_range": 120.10009765625,
-      "first_hour_high": 7266.1298828125,
-      "first_hour_low": 7146.02978515625,
-      "vix_close": 20.729999542236328
     }
   ],
-  "last_updated": "2026-12-17T01:38:52.962781",
+  "last_updated": "2026-12-17T23:58:30.905162",
   "date_range": {
-    "start": "2025-12-17",
-    "end": "2026-12-16"
+    "start": "2025-12-18",
+    "end": "2026-12-17"
   }
 }
